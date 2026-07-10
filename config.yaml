@@ -1,0 +1,15 @@
+# Manara app settings (edited by the desktop app's Folders and Go sections)
+
+# Folders the brief studies to judge whether news actually helps YOUR projects.
+# Point these at the folders where your real work lives (code, notes, plans).
+# projectmap.py scans them into data\project-map.md (filenames + headings +
+# one-line summaries) so the brief can say honestly "this applies to you" or
+# "this does not". Add yours in the app's Folders tab, or here by hand:
+study_folders: []
+#  - C:\projects\my-notes
+#  - C:\projects\my-app
+
+# One-time cookies export for Instagram and X (see INSTAGRAM-X-SETUP.md).
+# Point this at a cookies.txt from your logged-in browser; until it exists,
+# Instagram and X sources fall back to manual-drop.
+cookies_file: cookies.txt

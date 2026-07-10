@@ -1,0 +1,185 @@
+# Curated source recommendations shown in the app's Sources tab with one-click add.
+# Chosen for builders working with agents, local and open models, and fine-tuning.
+# Handles verified 2026-07-10.
+# Edit freely; each needs name, type, url, category, about, why, priority.
+
+recommendations:
+  # ---- AI automation & agents ----
+  - name: Nick Saraev
+    type: youtube
+    url: https://www.youtube.com/@nicksaraev
+    category: Automation & agents
+    about: Hands-on AI automation, agencies, n8n/Make, Claude Code and Codex workflows
+    why: The clearest builder-focused source for automation patterns your own agents can copy
+    priority: 1
+  - name: Cole Medin
+    type: youtube
+    url: https://www.youtube.com/@ColeMedin
+    category: Automation & agents
+    about: Building AI agents, context engineering, RAG, local-first agent stacks (Archon, Pydantic AI)
+    why: Directly on agents plus local-capable design; good on grep and context engineering over vector stores, a pattern that suits simple local-first stacks
+    priority: 1
+  - name: IndyDevDan
+    type: youtube
+    url: https://www.youtube.com/@indydevdan
+    category: Automation & agents
+    about: Agentic coding, Claude Code patterns, building software that runs itself
+    why: If you build with Claude Code, he is the sharpest on agentic-coding technique and structuring agent pipelines
+    priority: 1
+  - name: David Ondrej
+    type: youtube
+    url: https://www.youtube.com/@DavidOndrej
+    category: Automation & agents
+    about: Building AI agents and startups, practical no-fluff walkthroughs
+    why: Fast, concrete agent builds you can lift into your own projects; also useful if you sell what you build
+    priority: 2
+  - name: Sam Witteveen
+    type: youtube
+    url: https://www.youtube.com/@samwitteveenai
+    category: Automation & agents
+    about: Agent frameworks, LangGraph, model releases and how to actually use them
+    why: Bridges new models to working agent code, useful when a release needs a real integration
+    priority: 2
+
+  # ---- AI news & models ----
+  - name: Matt Wolfe
+    type: youtube
+    url: https://www.youtube.com/@mreflow
+    category: AI news
+    about: Broad weekly AI news roundups across tools and models
+    why: Wide net so you do not miss a launch; the brief will compress it to what touches your projects
+    priority: 2
+  - name: Matthew Berman
+    type: youtube
+    url: https://www.youtube.com/@matthew_berman
+    category: AI news
+    about: Model tests, open-weight releases, agent tools, benchmarks
+    why: Strong on open-weight and local-runnable models, a good match if you have a local-first goal
+    priority: 1
+  - name: Wes Roth
+    type: youtube
+    url: https://www.youtube.com/@WesRoth
+    category: AI news
+    about: Frontier AI news and research developments, explained
+    why: Good frontier-scene awareness so you stay current without doom-scrolling
+    priority: 3
+  - name: The AI Advantage
+    type: youtube
+    url: https://www.youtube.com/@aiadvantage
+    category: AI news
+    about: Practical, workflow-oriented AI updates
+    why: Signal on what is actually usable now, for builders who want working tools over hype
+    priority: 3
+  - name: 1littlecoder
+    type: youtube
+    url: https://www.youtube.com/@1littlecoder
+    category: AI news
+    about: Quick, technical takes on new open models and tools
+    why: Fast open-model coverage, often the small models that run on ordinary consumer hardware
+    priority: 2
+
+  # ---- ML research & depth ----
+  - name: bycloud
+    type: youtube
+    url: https://www.youtube.com/@bycloudAI
+    category: Research & depth
+    about: Curated ML research news, new architectures and training tricks
+    why: Depth on fine-tuning, quantization and efficiency, the exact areas that matter if you train your own LoRA
+    priority: 1
+  - name: Two Minute Papers
+    type: youtube
+    url: https://www.youtube.com/@TwoMinutePapers
+    category: Research & depth
+    about: Short, vivid explainers of new research results
+    why: Cheap way to track research momentum without reading every paper
+    priority: 3
+  - name: Yannic Kilcher
+    type: youtube
+    url: https://www.youtube.com/@YannicKilcher
+    category: Research & depth
+    about: Deep paper breakdowns and honest field commentary
+    why: When a paper actually matters, he explains it properly; good ground truth against hype
+    priority: 3
+
+  # ---- Engineering & tools ----
+  - name: Fireship
+    type: youtube
+    url: https://www.youtube.com/@Fireship
+    category: Engineering
+    about: Fast, high-signal developer news and tech explainers
+    why: Keeps the engineering side of your apps and tooling current in minutes
+    priority: 3
+
+  # ---- Blogs & newsletters (RSS, or page-watch fallback) ----
+  - name: Hugging Face blog
+    type: rss
+    url: https://huggingface.co/blog/feed.xml
+    category: Blogs & labs
+    about: New open models, datasets, and training/inference techniques
+    why: The home of open-weight releases and the tooling for running models locally and fine-tuning them
+    priority: 1
+  - name: Interconnects (Nathan Lambert)
+    type: rss
+    url: https://www.interconnects.ai/feed
+    category: Blogs & labs
+    about: Rigorous analysis of open models, RLHF, and the model landscape
+    why: The most honest read on open-model progress, which decides what you can run locally
+    priority: 2
+  - name: Import AI (Jack Clark)
+    type: rss
+    url: https://jack-clark.net/feed/
+    category: Blogs & labs
+    about: Weekly research-grade AI policy and capability roundup
+    why: Sober, benchmarked signal; a good counterweight to vendor claims in your brief
+    priority: 2
+  - name: Latent Space (swyx)
+    type: rss
+    url: https://www.latent.space/feed
+    category: Blogs & labs
+    about: AI engineering essays and interviews for builders
+    why: Practitioner depth on building with LLMs, close to your day-to-day
+    priority: 3
+  - name: The Batch (DeepLearning.AI)
+    type: rss
+    url: https://www.deeplearning.ai/the-batch/
+    category: Blogs & labs
+    about: Andrew Ng's weekly, well-structured news with a clear "why it matters"
+    why: A model for the brief's own format, and reliable signal on what is real
+    priority: 3
+
+  # ---- Local models & fine-tuning (GitHub releases) ----
+  - name: Ollama
+    type: github
+    url: https://github.com/ollama/ollama
+    category: Local & fine-tuning
+    about: Run open models locally; frequent releases add new models and features
+    why: The simplest local runtime for open models; its releases change what you can run on your own machine
+    priority: 1
+  - name: Unsloth
+    type: github
+    url: https://github.com/unslothai/unsloth
+    category: Local & fine-tuning
+    about: Fast, low-memory LoRA/QLoRA fine-tuning for open models
+    why: The go-to tool if you fine-tune a LoRA on your own data with modest hardware; watch its model support
+    priority: 1
+  - name: vLLM
+    type: github
+    url: https://github.com/vllm-project/vllm
+    category: Local & fine-tuning
+    about: High-throughput local/served inference for open models
+    why: The serving layer once your local models need real throughput; release notes signal what you can host
+    priority: 2
+  - name: faster-whisper
+    type: github
+    url: https://github.com/SYSTRAN/faster-whisper
+    category: Local & fine-tuning
+    about: Fast local speech-to-text (Whisper), CPU-capable
+    why: Solid local speech-to-text for any voice-driven tool you build; watch for accuracy and speed gains
+    priority: 2
+  - name: transformers (Hugging Face)
+    type: github
+    url: https://github.com/huggingface/transformers
+    category: Local & fine-tuning
+    about: The core library new open models ship into first
+    why: When a model you care about is supported here, it becomes runnable in your stack
+    priority: 3

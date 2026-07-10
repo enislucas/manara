@@ -1,0 +1,21 @@
+# secrets and personal data never enter the repo
+cookies.txt
+private-names.txt
+my-context.md.bak
+
+# runtime output (your news, your words, your records stay local)
+app.log
+__pycache__/
+data/
+inbox/
+briefs/
+threads/
+drops/
+manual-drop/
+queue/links.txt
+queue/ideas/*
+!queue/ideas/.gitkeep
+LIBRARY.md
+LINKS.md
+PENDING.md
+*-REQUEST.md

@@ -1,0 +1,36 @@
+# sources.yaml  (Manara watch-list, edited by the app or by hand)
+# type: youtube | rss | blog | github | instagram | x | manual
+# priority: 1 = must-read, 2 = normal, 3 = skim
+# A starter watch-list ships below; add and remove freely in the Sources tab.
+
+sources:
+- name: AI Search
+  type: youtube
+  url: https://www.youtube.com/@theAIsearch
+  priority: 1
+  notes: broad AI news and tools, good local/open-model coverage
+- name: AI Revolution
+  type: youtube
+  url: https://www.youtube.com/@airevolutionx
+  priority: 2
+  notes: fast breadth net for launches
+- name: Anthropic news
+  type: rss
+  url: https://www.anthropic.com/news
+  priority: 1
+  notes: no feed, watched as a page
+- name: OpenAI news
+  type: rss
+  url: https://openai.com/news/rss.xml
+  priority: 1
+  notes: official RSS feed
+- name: Google DeepMind blog
+  type: rss
+  url: https://deepmind.google/blog/rss.xml
+  priority: 2
+  notes: official RSS feed
+- name: DeepSeek news
+  type: rss
+  url: https://api-docs.deepseek.com/updates
+  priority: 2
+  notes: no feed, watched as a page (their release changelog)
